@@ -41,7 +41,7 @@ vetis-tokio = { version = "0.1.2-beta.8", features = [
 
 [dev-dependencies]
 deboa = { version = "0.1.5" }
-deboa-tokio = { version = "0.1.4", default-features = false, features = [
+deboa-tokio = { version = "0.2.0", default-features = false, features = [
   "http2",
   #"http3",
   "rust-tls",
